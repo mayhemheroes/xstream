@@ -1,0 +1,9 @@
+project: xstream
+target: XmlFuzzer
+
+cmds:
+  - cmd: /mayhem/XmlFuzzer
+    env:
+      LD_LIBRARY_PATH: /usr/lib/jvm/java-21-openjdk-amd64/lib/server:/mayhem/mayhem-out:/mayhem
+    libfuzzer: true
+    timeout: 90

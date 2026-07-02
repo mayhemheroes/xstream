@@ -1,0 +1,22 @@
+# .dockerignore for the commit-image build.
+# Goal: bake in the FULL repo (including .git history — the grader uses it),
+# dropping only local build artifacts and editor/OS cruft.
+
+# ── Build outputs / local cruft ──────────────────────────────────────────────
+target/
+**/target/
+mayhem-out/
+mayhem-build/
+*.o
+*.a
+*.so
+*.class
+**/__pycache__/
+
+# ── Editor / OS noise ────────────────────────────────────────────────────────
+.DS_Store
+*.swp
+*~
+
+# Keep .git (required for grader / PATCH tier).
+!.git

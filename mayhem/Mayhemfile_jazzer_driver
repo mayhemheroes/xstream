@@ -1,0 +1,9 @@
+project: xstream
+target: jazzer_driver
+
+cmds:
+  - cmd: /mayhem/jazzer_driver
+    env:
+      LD_LIBRARY_PATH: /usr/lib/jvm/java-21-openjdk-amd64/lib/server:/mayhem/mayhem-out:/mayhem
+    libfuzzer: true
+    timeout: 90
